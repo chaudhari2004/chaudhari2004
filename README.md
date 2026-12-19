@@ -1,55 +1,65 @@
-<!-- ================= HEADER ================= -->
+ 
+<!-- ═════════════════════ HERO SECTION ═════════════════════ -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4776E6&height=220&section=header&text=Vivek%20Chaudhari&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Python%20Developer%20%7C%20Data%20Analyst%20%7C%20Cloud%20Enthusiast&descAlignY=60&descSize=17&animation=fadeIn" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:090979,50:2455A4,100:7B2FF7&text=VIVEK%20CHAUDHARI&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20SOFTWARE%20DEVELOPER%20%7C%20DATA%20ANALYST%20%7C%20CLOUD%20ENTHUSIAST&descSize=12&descAlignY=59&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1500&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Real-World+Applications;Exploring+Python+%26+SQL;Data+Analytics+%7C+Power+BI;AWS+Cloud+%7C+DevOps;Always+Learning%2C+Always+Building" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&lines=Building+Ideas+Into+Real+Applications;Python+%7C+SQL+%7C+Full+Stack+Development;Frontend+%7C+Backend+%7C+Database;Data+Analytics+%7C+Power+BI;AWS+Cloud+%7C+DevOps;Learning+Today.+Building+Tomorrow." />
 
-<p>
-<a href="https://github.com/chaudhari2004"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/vivek-chaudhari-a033b6259"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-<a href="https://vivek-chaudhari-portfolio-beta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=flat-square&logo=vercel&logoColor=white"/></a>
-<a href="mailto:chaudharivivek2004@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
-</p>
+<br/>
+
+<a href="https://github.com/chaudhari2004"><img src="https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/vivek-chaudhari-a033b6259"><img src="https://img.shields.io/badge/LinkedIn-Connect-0969DA?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://vivek-chaudhari-portfolio-beta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-7B2FF7?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
 </div>
 
----
+<br/>
 
-## 👨‍💻 About Me
+<!-- ═════════════════════ ABOUT ME ═════════════════════ -->
 
-Hello! I'm **Vivek Chaudhari**, a Computer Science & Engineering graduate specializing in Data Science.
+## ✦ ABOUT ME
 
-I'm passionate about building practical software applications, analyzing data, and exploring cloud technologies.
+<img align="right" width="230" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+Hey there! I'm **Vivek Chaudhari**.
+
+A Computer Science & Engineering graduate specializing in Data Science, passionate about full stack development, software engineering, data analytics, and cloud technologies.
 
 - 🎓 B.Tech in Computer Science & Engineering (Data Science)
-- 🐍 Interested in Python Development & Automation
-- 📊 Exploring SQL, Power BI & Data Analytics
-- ☁️ Learning AWS Cloud & DevOps
-- 💡 Building real-world projects and continuously improving my skills
-- 🤝 Open to collaboration, learning and entry-level opportunities
+- 💻 Full Stack Development & Python Programming
+- 🎨 HTML, CSS, JavaScript, Bootstrap & React
+- ⚙️ Python, Flask, SQL & MySQL
+- 📊 Power BI, Excel & Data Analytics
+- ☁️ AWS Cloud & DevOps
+- 🚀 Building practical, real-world applications
+- 🤝 Open to collaboration and entry-level opportunities
+
+<br clear="right"/>
 
 ---
 
-## 🛠️ Technical Skills
+<!-- ═════════════════════ TECH STACK ═════════════════════ -->
+
+## ✦ TECHNOLOGIES & TOOLS
 
 ### 🎨 Frontend Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react&theme=dark" />
 </p>
 
-### ⚙️ Backend Development
+### ⚙️ Backend & Programming
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,flask,django,java" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,flask,django,java&theme=dark" />
 </p>
 
-### 📊 Data Analytics & Databases
+### 📊 Data Analytics & Visualization
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
 <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
@@ -58,157 +68,139 @@ I'm passionate about building practical software applications, analyzing data, a
 
 ### ☁️ Cloud & DevOps
 
-<p>
-<img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github,terraform" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,terraform&theme=dark" />
 </p>
 
-### 🔧 Development Tools
+### 🔧 Developer Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=vscode,pycharm,jupyter" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,jupyter&theme=dark" />
 </p>
 
 ---
 
-## 🚀 Featured Projects
+<!-- ═════════════════════ PROJECTS ═════════════════════ -->
+
+## ✦ FEATURED PROJECTS
+
+<div align="center">
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🌪️ DisAlert
+<h3>🌪️ DisAlert</h3>
 
 **Disaster Alert System**
 
 A cloud-based disaster notification application.
 
-- Python & Flask
-- AWS SNS, Lambda
-- S3, DynamoDB
-- CloudWatch & IAM
+`Python` `Flask` `AWS SNS` `Lambda` `S3` `DynamoDB` `CloudWatch`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🏨 Hotelytics
+<h3>🏨 Hotelytics</h3>
 
 **Hotel Booking Analytics**
 
-Analyzing hotel booking data to identify business trends.
+Hotel booking data analysis and business intelligence.
 
-- SQL & Python
-- Excel
-- Power BI
-- Data Analysis
+`SQL` `Python` `Excel` `Power BI`
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🚖 RideLens
+<h3>🚖 RideLens</h3>
 
 **OLA Ride Analytics**
 
-Analyzing ride-booking data and business KPIs.
+Ride-booking analysis and KPI reporting.
 
-- SQL
-- Python
-- Power BI
-- Data Visualization
+`SQL` `Python` `Power BI`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🤖 Jarvis AI Assistant
+<h3>♻️ FoodShare</h3>
 
-**Python Desktop Assistant**
+**Food Donation Platform**
 
-A voice-controlled desktop assistant.
+A platform connecting food donors and recipients.
 
-- Python
-- Speech Recognition
-- Text-to-Speech
-- Automation
+`Python` `Flask` `MySQL` `HTML` `CSS` `JavaScript` `Bootstrap`
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### ♻️ FoodShare
+<h3>🤖 Jarvis AI</h3>
 
-**Food Donation Platform**
+**Desktop Voice Assistant**
 
-Connecting food donors with recipients.
+A voice-controlled desktop automation assistant.
 
-- Python & Flask
-- MySQL
-- HTML, CSS, JavaScript
-- Bootstrap
+`Python` `Speech Recognition` `Text-to-Speech` `Automation`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 📊 Social Media Analysis
+<h3>📊 Social Media Analysis</h3>
 
 **SQL Analytics Project**
 
-Analyzing user activity and social media engagement.
+Analyzing user activity and engagement patterns.
 
-- MySQL
-- SQL Joins
-- Subqueries
-- CTEs & Window Functions
+`MySQL` `Joins` `Subqueries` `CTEs` `Window Functions`
 
 </td>
 </tr>
 </table>
 
+</div>
+
 ---
 
-## 📊 GitHub Analytics
+<!-- ═════════════════════ GITHUB LANGUAGES ═════════════════════ -->
+
+## ✦ GITHUB LANGUAGE OVERVIEW
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chaudhari2004&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="55%" alt="Most Used Languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chaudhari2004&layout=donut&theme=tokyonight&hide_border=true&langs_count=8" width="48%" alt="GitHub Most Used Languages"/>
 
 </div>
 
 ---
 
+<!-- ═════════════════════ CONNECT ═════════════════════ -->
 
-
----
-
-## 🌐 Let's Connect
+## ✦ LET'S CONNECT
 
 <div align="center">
 
-**Interested in technology, development, data analytics and cloud computing? Let's connect!**
+**Have an idea, project or opportunity? Let's connect and build something meaningful!**
 
-<a href="https://www.linkedin.com/in/vivek-chaudhari-a033b6259">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
+<a href="https://www.linkedin.com/in/vivek-chaudhari-a033b6259"><img src="https://img.shields.io/badge/LinkedIn-Professional_Network-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
-<a href="https://github.com/chaudhari2004">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
-</a>
+<a href="mailto:chaudharivivek2004@gmail.com"><img src="https://img.shields.io/badge/Gmail-Get_In_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-<a href="https://vivek-chaudhari-portfolio-beta.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Explore-6C63FF?style=for-the-badge&logo=vercel"/>
-</a>
+<a href="https://github.com/chaudhari2004"><img src="https://img.shields.io/badge/GitHub-Follow_My_Work-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
-<a href="mailto:chaudharivivek2004@gmail.com">
-<img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
+<a href="https://vivek-chaudhari-portfolio-beta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore_My_Work-7B2FF7?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
 <br/><br/>
 
-**💡 Learn. Build. Analyze. Innovate.**
+### 💡 BUILD • LEARN • INNOVATE
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4776E6&height=110&section=footer" width="100%"/>
+*Turning curiosity into code and ideas into impact.*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:090979,50:2455A4,100:7B2FF7&section=footer"/>
 
 </div>
