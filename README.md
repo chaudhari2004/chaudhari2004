@@ -126,7 +126,7 @@ Ride-booking analysis and KPI reporting.
 </td>
 <td width="50%" valign="top">
 
-<h3>♻️ FoodShare</h3>
+<h3>♻️ FoodShare -  Web Based Application</h3>
 
 **Food Donation Platform**
 
