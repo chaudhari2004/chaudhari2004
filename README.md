@@ -168,15 +168,7 @@ Analyzing user activity and engagement patterns.
 
 <!-- ═════════════════════ GITHUB LANGUAGES ═════════════════════ -->
 
-## ✦ GITHUB LANGUAGE OVERVIEW
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chaudhari2004&layout=donut&theme=tokyonight&hide_border=true&langs_count=8" width="48%" alt="GitHub Most Used Languages"/>
-
-</div>
-
----
 
 <!-- ═════════════════════ CONNECT ═════════════════════ -->
 
@@ -211,3 +203,7 @@ profile yhi rehne do starting kaa attractvie
 and other bhi more attractive kr do
 
 github stats mat add karo
+
+
+
+github langauge ka secrion blank aa rhha avaha koi image nh  show ho rha
